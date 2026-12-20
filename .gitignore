@@ -1,0 +1,14 @@
+# Dados sensíveis: fotos de tickets/NF e planilhas geradas (CNPJ, valores, pagamentos)
+entrada/*
+!entrada/.gitkeep
+saida/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
